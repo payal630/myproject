@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PulseLife - Contact Us</title>
+    <!-- FontAwesome Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Local Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-droplet animate-pulse"></i>
+                <span>Pulse</span>Life
+            </a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="camps.html" class="nav-link">Blood Camps</a></li>
+                    <li><a href="register.html" class="nav-link">Register</a></li>
+                    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                    <li><a href="register.html" class="nav-cta">Donate Now</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page Header banner -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <h1>Contact Us</h1>
+            <div class="breadcrumbs">
+                <a href="index.html">Home</a>
+                <i class="fa-solid fa-angle-right"></i>
+                <span>Contact Us</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Grid Panel & Form -->
+    <section class="section">
+        <div class="contact-grid">
+            <!-- Left Info Panel -->
+            <div class="contact-info-panel">
+                <h2 style="font-weight: 700; font-size: 1.8rem; color: var(--dark-bg); margin-bottom: 10px;">Get in Touch</h2>
+                <p style="color: var(--muted-text); margin-bottom: 25px;">Have questions about eligibility, donation processes, or need assistance hosting a camp? Reach out to our 24/7 medical support desk.</p>
+                
+                <!-- Info 1: Address -->
+                <div class="contact-info-card">
+                    <div class="contact-info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="contact-info-text">
+                        <h4>Headquarters Office</h4>
+                        <p>123 PulseLife Way, Lifesaver City, LC 90210</p>
+                    </div>
+                </div>
+
+                <!-- Info 2: Phone -->
+                <div class="contact-info-card">
+                    <div class="contact-info-icon"><i class="fa-solid fa-phone-volume"></i></div>
+                    <div class="contact-info-text">
+                        <h4>Emergency Hotline</h4>
+                        <p>+1 (555) 019-2831<br>+1 (555) 019-9482</p>
+                    </div>
+                </div>
+
+                <!-- Info 3: Email -->
+                <div class="contact-info-card">
+                    <div class="contact-info-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+                    <div class="contact-info-text">
+                        <h4>General Queries</h4>
+                        <p>support@pulselife.org<br>camps@pulselife.org</p>
+                    </div>
+                </div>
+
+                <!-- Info 4: Hours -->
+                <div class="contact-info-card">
+                    <div class="contact-info-icon"><i class="fa-solid fa-clock"></i></div>
+                    <div class="contact-info-text">
+                        <h4>Operating Hours</h4>
+                        <p>Mon - Fri: 8:00 AM - 6:00 PM<br>Sat: 9:00 AM - 2:00 PM</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Contact Form -->
+            <div class="form-container" style="margin: 0; padding: 30px;">
+                <h3 style="font-weight: 700; color: var(--dark-bg); font-size: 1.4rem; margin-bottom: 20px;">Send a Message</h3>
+                <form id="contactForm" novalidate>
+                    <div class="form-group" style="margin-bottom: 20px;">
+                        <label for="contactName">Your Name <span>*</span></label>
+                        <input type="text" id="contactName" class="form-control" placeholder="Jane Smith" required>
+                        <div class="invalid-feedback">Please enter your name.</div>
+                    </div>
+
+                    <div class="form-group" style="margin-bottom: 20px;">
+                        <label for="contactEmail">Your Email <span>*</span></label>
+                        <input type="email" id="contactEmail" class="form-control" placeholder="jane@example.com" required>
+                        <div class="invalid-feedback">Please enter a valid email address.</div>
+                    </div>
+
+                    <div class="form-group" style="margin-bottom: 20px;">
+                        <label for="contactSubject">Subject <span>*</span></label>
+                        <input type="text" id="contactSubject" class="form-control" placeholder="e.g. Hosting a Drive, Blood Eligibility" required>
+                        <div class="invalid-feedback">Please specify a subject.</div>
+                    </div>
+
+                    <div class="form-group" style="margin-bottom: 25px;">
+                        <label for="contactMessage">Your Message <span>*</span></label>
+                        <textarea id="contactMessage" class="form-control" placeholder="Type your message details here..." rows="5" style="resize: none;" required></textarea>
+                        <div class="invalid-feedback">Please write a message.</div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 12px;">
+                        <i class="fa-solid fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Embedded Interactive Map Section -->
+        <div class="contact-grid" style="grid-template-columns: 1fr; margin-top: 40px;">
+            <div class="map-placeholder">
+                <!-- OpenStreetMap Embed Frame -->
+                <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=-0.15%2C51.50%2C-0.11%2C51.52&amp;layer=mapnik" aria-label="HQ Map Location"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-widget about-widget">
+                <a href="index.html" class="logo">
+                    <i class="fa-solid fa-droplet text-primary"></i>
+                    <span style="color:#FFF;">Pulse</span>Life
+                </a>
+                <p style="margin-top: 15px;">PulseLife is a modern platform committed to bridging the gap between blood donors and recipients. We facilitate accessible, safe, and efficient blood donations to save lives.</p>
+                <div class="footer-socials">
+                    <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-widget">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="camps.html">Blood Camps</a></li>
+                    <li><a href="register.html">Donor Registration</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-widget">
+                <h3>Support & Info</h3>
+                <ul class="footer-links">
+                    <li><a href="about.html#eligibility">Eligibility Criteria</a></li>
+                    <li><a href="about.html#faq">FAQ Section</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="contact.html">Emergency Request</a></li>
+                </ul>
+            </div>
+            <div class="footer-widget">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our newsletter to receive updates on upcoming blood donation camps, health tips, and impact stories.</p>
+                <form class="newsletter-form" action="#" onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+                    <input type="email" placeholder="Your Email Address" class="newsletter-input" required aria-label="Email address for newsletter">
+                    <button type="submit" class="newsletter-btn" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 PulseLife. All Rights Reserved. Designed for saving lives.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="js/script.js"></script>
+    <script>
+        // Check if query parameter "subject" is set (to pre-fill subject field)
+        const urlParams = new URLSearchParams(window.location.search);
+        const sub = urlParams.get('subject');
+        if (sub && document.getElementById('contactSubject')) {
+            document.getElementById('contactSubject').value = sub;
+        }
+    </script>
+</body>
+</html>
