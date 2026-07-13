@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PulseLife - Blood Donation & Lifesaving Community</title>
+    <!-- FontAwesome Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Local Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-droplet animate-pulse"></i>
+                <span>Pulse</span>Life
+            </a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="camps.html" class="nav-link">Blood Camps</a></li>
+                    <li><a href="register.html" class="nav-link">Register</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><a href="register.html" class="nav-cta">Donate Now</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-tagline">
+                    <i class="fa-solid fa-heart animate-pulse"></i> Be a Lifesaver Today
+                </div>
+                <h1 class="hero-title">Every Drop Counts.<br>Donate Blood, <br><span>Save Lives</span>.</h1>
+                <p class="hero-description">Your simple contribution can bring back a smile, heal a family, and save up to three lives. Join our community of noble donors today.</p>
+                <div class="hero-buttons">
+                    <a href="register.html" class="btn btn-primary">
+                        <i class="fa-solid fa-user-plus"></i> Register as Donor
+                    </a>
+                    <a href="camps.html" class="btn btn-secondary">
+                        <i class="fa-solid fa-location-dot"></i> Find Camps
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <div class="hero-image-bg"></div>
+                <!-- Inline Custom SVG Illustration for Healthcare and Blood Donation -->
+                <svg class="hero-image" width="500" height="500" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Background Soft Gradients -->
+                    <circle cx="250" cy="250" r="180" fill="#FFF5F5"/>
+                    <circle cx="250" cy="250" r="130" fill="#FED7D7"/>
+                    
+                    <!-- Decorative Floating Crosses and Hearts -->
+                    <path d="M70 180H86V196H70V180Z" fill="#E53E3E" opacity="0.3"/>
+                    <path d="M78 172V204" stroke="#E53E3E" stroke-width="4" stroke-linecap="round" opacity="0.3"/>
+                    <path d="M410 120H426V136H410V120Z" fill="#E53E3E" opacity="0.4"/>
+                    <path d="M418 112V144" stroke="#E53E3E" stroke-width="4" stroke-linecap="round" opacity="0.4"/>
+                    
+                    <path d="M120 380C120 370 135 360 135 370C135 380 120 390 120 380Z" fill="#FF8787" opacity="0.6"/>
+                    <path d="M380 320C380 310 395 300 395 310C395 320 380 330 380 320Z" fill="#FF8787" opacity="0.6"/>
+
+                    <!-- Abstract Pulse Line -->
+                    <path d="M90 270H160L175 220L195 320L215 250L230 270H410" stroke="#FF8787" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M150 270L175 220L195 320L215 250L235 270" stroke="#E53E3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+                    <!-- Glowing Core Shape: Double Layer Circle -->
+                    <circle cx="250" cy="250" r="85" fill="#E53E3E" opacity="0.1"/>
+                    <circle cx="250" cy="250" r="70" fill="url(#coreGradient)" filter="drop-shadow(0px 10px 20px rgba(229, 62, 62, 0.45))"/>
+                    
+                    <!-- Stylized Blood Droplet inside Circle -->
+                    <path d="M250 205C250 205 215 242.3 215 264.4C215 283 230.7 298 250 298C269.3 298 285 283 285 264.4C285 242.3 250 205 250 205Z" fill="white"/>
+                    <path d="M244 225C244 225 227 248.5 227 262.5C227 274.2 236.9 283.7 249 283.7C251 283.7 249.2 281.9 249.2 279C249.2 265 244 225 244 225Z" fill="#FFF5F5" opacity="0.75"/>
+
+                    <!-- Hand Supporting Heart Illustration -->
+                    <path d="M190 350C210 330 235 325 250 335C265 345 280 345 310 330L330 360C300 375 285 375 265 365C250 355 225 360 210 380L190 350Z" fill="#1A202C" opacity="0.15"/>
+
+                    <!-- Gradients Definition -->
+                    <defs>
+                        <radialGradient id="coreGradient" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(250 250) rotate(90) scale(70)">
+                            <stop stop-color="#FF6B6B"/>
+                            <stop offset="1" stop-color="#E53E3E"/>
+                        </radialGradient>
+                    </defs>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stat-item">
+                <h3 class="stat-number" data-target="12500">0+</h3>
+                <p>Donors Registered</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="stat-number" data-target="8200">0+</h3>
+                <p>Liters Donated</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="stat-number" data-target="450">0+</h3>
+                <p>Blood Camps Hosted</p>
+            </div>
+            <div class="stat-item">
+                <h3 class="stat-number" data-target="25000">0+</h3>
+                <p>Lives Saved</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blood Group Compatibility & Search Section -->
+    <section class="section bg-white reveal">
+        <div class="text-center">
+            <h2 class="section-title">Blood Group Cards</h2>
+            <p class="section-subtitle">Search your blood group below to instantly locate matching compatibilities. Select "Register" to enroll for a specific type.</p>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="search-container">
+            <div class="search-input-wrapper">
+                <input type="text" id="bloodSearch" class="search-input" placeholder="Search your blood group (e.g., A+, O-, AB+)..." aria-label="Search blood group">
+                <button type="button" id="bloodSearchBtn" class="search-btn">
+                    <i class="fa-solid fa-magnifying-glass"></i> Search
+                </button>
+            </div>
+        </div>
+
+        <!-- Grid of 8 Blood Groups -->
+        <div class="blood-grid">
+            <!-- A+ -->
+            <div class="blood-card" data-blood="A+">
+                <div class="blood-icon"><i class="fa-solid fa-droplet"></i></div>
+                <div class="blood-type">A+</div>
+                <div class="compatibility-list">
+                    <div class="compatibility-item">Can Give To: <span>A+, AB+</span></div>
+                    <div class="compatibility-item">Can Receive From: <span>A+, A-, O+, O-</span></div>
+                </div>
+                <a href="register.html?blood=A%2B" class="btn btn-primary">Register A+</a>
+            </div>
+
+            <!-- A- -->
+            <div class="blood-card" data-blood="A-">
+                <div class="blood-icon"><i class="fa-solid fa-droplet"></i></div>
+                <div class="blood-type">A-</div>
+                <div class="compatibility-list">
+                    <div class="compatibility-item">Can Give To: <span>A+, A-, AB+, AB-</span></div>
+                    <div class="compatibility-item">Can Receive From: <span>A-, O-</span></div>
+                </div>
+                <a href="register.html?blood=A-" class="btn btn-primary">Register A-</a>
+            </div>
+
+            <!-- B+ -->
+            <div class="blood-card" data-blood="B+">
+                <div class="blood-icon"><i class="fa-solid fa-droplet"></i></div>
+                <div class="blood-type">B+</div>
+                <div class="compatibility-list">
+                    <div class="compatibility-item">Can Give To: <span>B+, AB+</span></div>
+                    <div class="compatibility-item">Can Receive From: <span>B+, B-, O+, O-</span></div>
+                </div>
+                <a href="register.html?blood=B%2B" class="btn btn-primary">Register B+</a>
+            </div>
+
+            <!-- B- -->
+            <div class="blood-card" data-blood="B-">
+                <div class="blood-icon"><i class="fa-solid fa-droplet"></i></div>
+                <div class="blood-type">B-</div>
+                <div class="compatibility-list">
+                    <div class="compatibility-item">Can Give To: <span>B+, B-, AB+, AB-</span></div>
+                    <div class="compatibility-item">Can Receive From: <span>B-, O-</span></div>
+                </div>
+                <a href="register.html?blood=B-" class="btn btn-primary">Register B-</a>
+            </div>
+
+            <!-- AB+ -->
+            <div class="blood-card" data-blood="AB+">
+                <div class="blood-icon"><i class="fa-solid fa-droplet"></i></div>
+                <div class="blood-type">AB+</div>
+                <div class="compatibility-list">
+                    <div class="compatibility-item">Can Give To: <span>AB+ Only</span></div>
+                    <div class="compatibility-item">Can Receive From: <span>Everyone (Universal)</span></div>
+                </div>
+                <a href="register.html?blood=AB%2B" class="btn btn-primary">Register AB+</a>
+            </div>
+
+            <!-- AB- -->
+            <div class="blood-card" data-blood="AB-">
+                <div class="blood-icon"><i class="fa-solid fa-droplet"></i></div>
+                <div class="blood-type">AB-</div>
+                <div class="compatibility-list">
+                    <div class="compatibility-item">Can Give To: <span>AB+, AB-</span></div>
+                    <div class="compatibility-item">Can Receive From: <span>AB-, A-, B-, O-</span></div>
+                </div>
+                <a href="register.html?blood=AB-" class="btn btn-primary">Register AB-</a>
+            </div>
+
+            <!-- O+ -->
+            <div class="blood-card" data-blood="O+">
+                <div class="blood-icon"><i class="fa-solid fa-droplet"></i></div>
+                <div class="blood-type">O+</div>
+                <div class="compatibility-list">
+                    <div class="compatibility-item">Can Give To: <span>O+, A+, B+, AB+</span></div>
+                    <div class="compatibility-item">Can Receive From: <span>O+, O-</span></div>
+                </div>
+                <a href="register.html?blood=O%2B" class="btn btn-primary">Register O+</a>
+            </div>
+
+            <!-- O- -->
+            <div class="blood-card" data-blood="O-">
+                <div class="blood-icon"><i class="fa-solid fa-droplet"></i></div>
+                <div class="blood-type">O-</div>
+                <div class="compatibility-list">
+                    <div class="compatibility-item">Can Give To: <span>Everyone (Universal)</span></div>
+                    <div class="compatibility-item">Can Receive From: <span>O- Only</span></div>
+                </div>
+                <a href="register.html?blood=O-" class="btn btn-primary">Register O-</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Donation Camps (Preview) -->
+    <section class="section reveal">
+        <div class="text-center">
+            <h2 class="section-title">Upcoming Donation Camps</h2>
+            <p class="section-subtitle">Find a blood donation drive near you. Register online to secure your slot, skip the line, and donate efficiently.</p>
+        </div>
+
+        <div class="camps-grid">
+            <!-- Camp 1 -->
+            <div class="camp-card">
+                <div class="camp-header">
+                    <div class="camp-date">
+                        <i class="fa-regular fa-calendar-days"></i>
+                        <span>July 25, 2026</span>
+                    </div>
+                    <div class="camp-time">09:00 AM</div>
+                </div>
+                <div class="camp-body">
+                    <h3 class="camp-title">Metro Community Center Drive</h3>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Central Hall, 4th Avenue, Metro City</span>
+                    </div>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-hospital"></i>
+                        <span>Organized by: City Red Cross Society</span>
+                    </div>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-briefcase-medical"></i>
+                        <span>Urgent Request: O-, A-, B+ groups</span>
+                    </div>
+                </div>
+                <div class="camp-footer">
+                    <a href="register.html?camp=Metro+Community+Center" class="btn btn-primary">Join Camp</a>
+                </div>
+            </div>
+
+            <!-- Camp 2 -->
+            <div class="camp-card">
+                <div class="camp-header">
+                    <div class="camp-date">
+                        <i class="fa-regular fa-calendar-days"></i>
+                        <span>August 02, 2026</span>
+                    </div>
+                    <div class="camp-time">10:00 AM</div>
+                </div>
+                <div class="camp-body">
+                    <h3 class="camp-title">St. Jude Hospital Blood Drive</h3>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Donation Block Room B, Downtown</span>
+                    </div>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-hospital"></i>
+                        <span>Organized by: St. Jude Blood Bank</span>
+                    </div>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-briefcase-medical"></i>
+                        <span>Urgent Request: AB-, O+, A+ groups</span>
+                    </div>
+                </div>
+                <div class="camp-footer">
+                    <a href="register.html?camp=St.+Jude+Hospital" class="btn btn-primary">Join Camp</a>
+                </div>
+            </div>
+
+            <!-- Camp 3 -->
+            <div class="camp-card">
+                <div class="camp-header">
+                    <div class="camp-date">
+                        <i class="fa-regular fa-calendar-days"></i>
+                        <span>August 18, 2026</span>
+                    </div>
+                    <div class="camp-time">08:30 AM</div>
+                </div>
+                <div class="camp-body">
+                    <h3 class="camp-title">Tech Park Corporate Camp</h3>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Block C Cafeteria, Tech Horizon Park</span>
+                    </div>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-hospital"></i>
+                        <span>Organized by: Rotary Life Services</span>
+                    </div>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-briefcase-medical"></i>
+                        <span>Urgent Request: All Blood Groups</span>
+                    </div>
+                </div>
+                <div class="camp-footer">
+                    <a href="register.html?camp=Tech+Park+Corporate" class="btn btn-primary">Join Camp</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center" style="margin-top: 40px;">
+            <a href="camps.html" class="btn btn-secondary">
+                <i class="fa-solid fa-list-ul"></i> View All Upcoming Camps
+            </a>
+        </div>
+    </section>
+
+    <!-- Why Donate Blood? Section -->
+    <section class="section bg-white reveal">
+        <div class="why-donate">
+            <div class="why-donate-image">
+                <!-- Custom Inline SVG representing healthy blood cells & heartbeat -->
+                <svg width="100%" height="320" viewBox="0 0 500 320" fill="none" xmlns="http://www.w3.org/2000/svg" style="background-color: #FFF5F5;">
+                    <circle cx="250" cy="160" r="120" fill="#FED7D7" opacity="0.5"/>
+                    <circle cx="250" cy="160" r="80" fill="#FEB2B2" opacity="0.6"/>
+                    
+                    <!-- Stylized red blood cells -->
+                    <circle cx="220" cy="130" r="22" fill="#E53E3E" filter="drop-shadow(0 4px 6px rgba(0,0,0,0.1))"/>
+                    <circle cx="220" cy="130" r="12" fill="#FF8787" opacity="0.6"/>
+
+                    <circle cx="290" cy="150" r="30" fill="#C53030" filter="drop-shadow(0 4px 8px rgba(0,0,0,0.15))"/>
+                    <circle cx="290" cy="150" r="16" fill="#FF6B6B" opacity="0.5"/>
+
+                    <circle cx="240" cy="200" r="18" fill="#E53E3E" filter="drop-shadow(0 2px 4px rgba(0,0,0,0.1))"/>
+                    <circle cx="240" cy="200" r="10" fill="#FF8787" opacity="0.6"/>
+
+                    <circle cx="170" cy="170" r="15" fill="#FC8181" opacity="0.7"/>
+                    <circle cx="330" cy="110" r="20" fill="#FC8181" opacity="0.7"/>
+                    
+                    <!-- Pulse / Heart rate graphics -->
+                    <path d="M50 160H140L150 130L160 190L170 150L180 160H450" stroke="#E53E3E" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+                    
+                    <!-- Heart graphic center-ish -->
+                    <path d="M250 135C250 135 240 120 225 120C210 120 200 132 200 145C200 165 225 185 250 195C275 185 300 165 300 145C300 132 290 120 275 120C260 120 250 135 250 135Z" fill="#E53E3E" opacity="0.2"/>
+                </svg>
+            </div>
+            <div class="why-donate-content">
+                <h3>Why Donate Blood?</h3>
+                <p>Blood is essential for human life and has no synthetic substitute. Thousands of patients depend on donors like you for surgeries, cancer treatments, trauma care, and chronic illness therapies daily.</p>
+                
+                <div class="benefit-list">
+                    <!-- Benefit 1 -->
+                    <div class="benefit-item">
+                        <div class="benefit-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                        <div class="benefit-text">
+                            <h4>Save Lives</h4>
+                            <p>A single donation of whole blood can be split into red blood cells, plasma, and platelets to help multiple patients.</p>
+                        </div>
+                    </div>
+                    <!-- Benefit 2 -->
+                    <div class="benefit-item">
+                        <div class="benefit-icon"><i class="fa-solid fa-notes-medical"></i></div>
+                        <div class="benefit-text">
+                            <h4>Free Health Check-Up</h4>
+                            <p>Every donation process includes a basic physical check (pulse, blood pressure, temperature, and hemoglobin level).</p>
+                        </div>
+                    </div>
+                    <!-- Benefit 3 -->
+                    <div class="benefit-item">
+                        <div class="benefit-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+                        <div class="benefit-text">
+                            <h4>Improve Heart Health</h4>
+                            <p>Regular donations help maintain healthy iron levels in the blood, reducing risks of cardiovascular diseases.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-widget about-widget">
+                <a href="index.html" class="logo">
+                    <i class="fa-solid fa-droplet text-primary"></i>
+                    <span style="color:#FFF;">Pulse</span>Life
+                </a>
+                <p style="margin-top: 15px;">PulseLife is a modern platform committed to bridging the gap between blood donors and recipients. We facilitate accessible, safe, and efficient blood donations to save lives.</p>
+                <div class="footer-socials">
+                    <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-widget">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="camps.html">Blood Camps</a></li>
+                    <li><a href="register.html">Donor Registration</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-widget">
+                <h3>Support & Info</h3>
+                <ul class="footer-links">
+                    <li><a href="about.html#eligibility">Eligibility Criteria</a></li>
+                    <li><a href="about.html#faq">FAQ Section</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="contact.html">Emergency Request</a></li>
+                </ul>
+            </div>
+            <div class="footer-widget">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our newsletter to receive updates on upcoming blood donation camps, health tips, and impact stories.</p>
+                <form class="newsletter-form" action="#" onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+                    <input type="email" placeholder="Your Email Address" class="newsletter-input" required aria-label="Email address for newsletter">
+                    <button type="submit" class="newsletter-btn" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 PulseLife. All Rights Reserved. Designed for saving lives.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="js/script.js"></script>
+</body>
+</html>
