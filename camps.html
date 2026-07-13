@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PulseLife - Blood Donation Camps</title>
+    <!-- FontAwesome Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Local Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-droplet animate-pulse"></i>
+                <span>Pulse</span>Life
+            </a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="camps.html" class="nav-link active">Blood Camps</a></li>
+                    <li><a href="register.html" class="nav-link">Register</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><a href="register.html" class="nav-cta">Donate Now</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page Header banner -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <h1>Upcoming Blood Camps</h1>
+            <div class="breadcrumbs">
+                <a href="index.html">Home</a>
+                <i class="fa-solid fa-angle-right"></i>
+                <span>Blood Camps</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Camps Filtering & Main Grid -->
+    <section class="section">
+        <!-- Filter Bar -->
+        <div class="filter-bar">
+            <div class="filter-group">
+                <label for="campLocation">Filter by Location</label>
+                <select id="campLocation" class="filter-control">
+                    <option value="">All Locations</option>
+                    <option value="Metro City">Metro City</option>
+                    <option value="Downtown">Downtown</option>
+                    <option value="Tech Horizon">Tech Park</option>
+                    <option value="North Suburb">North Suburb</option>
+                    <option value="Riverside">Riverside</option>
+                    <option value="Eastside">Eastside</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="campBloodGroup">Blood Group Requested</label>
+                <select id="campBloodGroup" class="filter-control">
+                    <option value="">All Groups</option>
+                    <option value="O-">O- (Universal)</option>
+                    <option value="A+">A+</option>
+                    <option value="B+">B+</option>
+                    <option value="AB-">AB-</option>
+                    <option value="A-">A-</option>
+                    <option value="B-">B-</option>
+                    <option value="O+">O+</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- No Results Warning -->
+        <div id="noCampsResult" class="text-center" style="display: none; max-width: 600px; margin: 40px auto; padding: 30px; background-color: var(--secondary); border-radius: var(--border-radius); border: 1.5px dashed var(--border-color);">
+            <i class="fa-solid fa-circle-exclamation" style="font-size: 2.5rem; color: var(--primary); margin-bottom: 15px;"></i>
+            <h3 style="font-weight: 700; color: var(--dark-bg);">No Camps Found</h3>
+            <p style="color: var(--muted-text); margin-top: 5px;">We couldn't find any upcoming blood drives matching your specific filters. Try clearing your filters to see other drives.</p>
+        </div>
+
+        <!-- Camps Grid -->
+        <div class="camps-grid">
+            <!-- Camp 1 -->
+            <div class="camp-card" data-location="Metro City" data-blood-needed="O-, A-, B+, AB+, A+">
+                <div class="camp-header">
+                    <div class="camp-date">
+                        <i class="fa-regular fa-calendar-days"></i>
+                        <span>July 25, 2026</span>
+                    </div>
+                    <div class="camp-time">09:00 AM - 04:00 PM</div>
+                </div>
+                <div class="camp-body">
+                    <h3 class="camp-title">Metro Community Center Drive</h3>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Central Hall, 4th Avenue, Metro City</span>
+                    </div>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-hospital"></i>
+                        <span>Organized by: City Red Cross Society</span>
+                    </div>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-briefcase-medical"></i>
+                        <span>Blood Needed: O-, A-, B+, A+</span>
+                    </div>
+                </div>
+                <div class="camp-footer">
+                    <a href="register.html?camp=Metro+Community+Center" class="btn btn-primary">Join Camp</a>
+                    <button type="button" class="btn btn-secondary" onclick="openMapModal('Metro Community Center')">
+                        <i class="fa-solid fa-map"></i> Map
+                    </button>
+                </div>
+            </div>
+
+            <!-- Camp 2 -->
+            <div class="camp-card" data-location="Downtown" data-blood-needed="AB-, O+, A+, B-, O-">
+                <div class="camp-header">
+                    <div class="camp-date">
+                        <i class="fa-regular fa-calendar-days"></i>
+                        <span>August 02, 2026</span>
+                    </div>
+                    <div class="camp-time">10:00 AM - 05:00 PM</div>
+                </div>
+                <div class="camp-body">
+                    <h3 class="camp-title">St. Jude Hospital Blood Drive</h3>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Donation Block Room B, Downtown</span>
+                    </div>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-hospital"></i>
+                        <span>Organized by: St. Jude Blood Bank</span>
+                    </div>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-briefcase-medical"></i>
+                        <span>Blood Needed: AB-, O+, A+, O-</span>
+                    </div>
+                </div>
+                <div class="camp-footer">
+                    <a href="register.html?camp=St.+Jude+Hospital" class="btn btn-primary">Join Camp</a>
+                    <button type="button" class="btn btn-secondary" onclick="openMapModal('St. Jude Hospital')">
+                        <i class="fa-solid fa-map"></i> Map
+                    </button>
+                </div>
+            </div>
+
+            <!-- Camp 3 -->
+            <div class="camp-card" data-location="Tech Horizon Park" data-blood-needed="all">
+                <div class="camp-header">
+                    <div class="camp-date">
+                        <i class="fa-regular fa-calendar-days"></i>
+                        <span>August 18, 2026</span>
+                    </div>
+                    <div class="camp-time">08:30 AM - 03:30 PM</div>
+                </div>
+                <div class="camp-body">
+                    <h3 class="camp-title">Tech Park Corporate Camp</h3>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Block C Cafeteria, Tech Horizon Park</span>
+                    </div>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-hospital"></i>
+                        <span>Organized by: Rotary Life Services</span>
+                    </div>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-briefcase-medical"></i>
+                        <span>Blood Needed: All Blood Groups</span>
+                    </div>
+                </div>
+                <div class="camp-footer">
+                    <a href="register.html?camp=Tech+Park+Corporate" class="btn btn-primary">Join Camp</a>
+                    <button type="button" class="btn btn-secondary" onclick="openMapModal('Tech Horizon Park')">
+                        <i class="fa-solid fa-map"></i> Map
+                    </button>
+                </div>
+            </div>
+
+            <!-- Camp 4 -->
+            <div class="camp-card" data-location="North Suburb" data-blood-needed="A+, B+, O+, AB+">
+                <div class="camp-header">
+                    <div class="camp-date">
+                        <i class="fa-regular fa-calendar-days"></i>
+                        <span>August 27, 2026</span>
+                    </div>
+                    <div class="camp-time">09:00 AM - 02:00 PM</div>
+                </div>
+                <div class="camp-body">
+                    <h3 class="camp-title">North Suburb High Gym Drive</h3>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Main Gymnasium, School Lane, North Suburb</span>
+                    </div>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-hospital"></i>
+                        <span>Organized by: North Suburb Health Unit</span>
+                    </div>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-briefcase-medical"></i>
+                        <span>Blood Needed: A+, B+, O+, AB+</span>
+                    </div>
+                </div>
+                <div class="camp-footer">
+                    <a href="register.html?camp=North+Suburb+Gym" class="btn btn-primary">Join Camp</a>
+                    <button type="button" class="btn btn-secondary" onclick="openMapModal('North Suburb High School')">
+                        <i class="fa-solid fa-map"></i> Map
+                    </button>
+                </div>
+            </div>
+
+            <!-- Camp 5 -->
+            <div class="camp-card" data-location="Riverside" data-blood-needed="O-, O+, B-, A-, AB-">
+                <div class="camp-header">
+                    <div class="camp-date">
+                        <i class="fa-regular fa-calendar-days"></i>
+                        <span>September 05, 2026</span>
+                    </div>
+                    <div class="camp-time">11:00 AM - 06:00 PM</div>
+                </div>
+                <div class="camp-body">
+                    <h3 class="camp-title">Riverside Community Church Drive</h3>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Basement Hall, 77 Riverside Boulevard</span>
+                    </div>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-hospital"></i>
+                        <span>Organized by: Life Blood Services</span>
+                    </div>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-briefcase-medical"></i>
+                        <span>Blood Needed: O-, O+, B-, A-, AB-</span>
+                    </div>
+                </div>
+                <div class="camp-footer">
+                    <a href="register.html?camp=Riverside+Church" class="btn btn-primary">Join Camp</a>
+                    <button type="button" class="btn btn-secondary" onclick="openMapModal('Riverside Community Church')">
+                        <i class="fa-solid fa-map"></i> Map
+                    </button>
+                </div>
+            </div>
+
+            <!-- Camp 6 -->
+            <div class="camp-card" data-location="Eastside" data-blood-needed="A+, B+, AB+, AB-, O+">
+                <div class="camp-header">
+                    <div class="camp-date">
+                        <i class="fa-regular fa-calendar-days"></i>
+                        <span>September 14, 2026</span>
+                    </div>
+                    <div class="camp-time">10:00 AM - 04:30 PM</div>
+                </div>
+                <div class="camp-body">
+                    <h3 class="camp-title">Eastside Plaza Shopping Camp</h3>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Central Court Entrance, Eastside Plaza</span>
+                    </div>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-hospital"></i>
+                        <span>Organized by: Eastside Red Cross</span>
+                    </div>
+                    <div class="camp-info-item">
+                        <i class="fa-solid fa-briefcase-medical"></i>
+                        <span>Blood Needed: A+, B+, AB+, AB-, O+</span>
+                    </div>
+                </div>
+                <div class="camp-footer">
+                    <a href="register.html?camp=Eastside+Plaza" class="btn btn-primary">Join Camp</a>
+                    <button type="button" class="btn btn-secondary" onclick="openMapModal('Eastside Plaza')">
+                        <i class="fa-solid fa-map"></i> Map
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Host a Blood Drive Section -->
+    <section class="section bg-white reveal">
+        <div class="why-donate">
+            <div class="why-donate-image">
+                <!-- Custom SVG depicting organizing / hosting drive -->
+                <svg width="100%" height="320" viewBox="0 0 500 320" fill="none" xmlns="http://www.w3.org/2000/svg" style="background-color: var(--light-bg);">
+                    <!-- Abstract building outlines & gathering layout -->
+                    <rect x="80" y="100" width="100" height="150" rx="8" fill="#E2E8F0"/>
+                    <rect x="200" y="60" width="120" height="190" rx="8" fill="#CBD5E0"/>
+                    <rect x="340" y="120" width="90" height="130" rx="8" fill="#E2E8F0"/>
+                    
+                    <!-- Windows -->
+                    <rect x="220" y="80" width="20" height="30" rx="2" fill="white" opacity="0.8"/>
+                    <rect x="280" y="80" width="20" height="30" rx="2" fill="white" opacity="0.8"/>
+                    <rect x="220" y="130" width="20" height="30" rx="2" fill="white" opacity="0.8"/>
+                    <rect x="280" y="130" width="20" height="30" rx="2" fill="white" opacity="0.8"/>
+
+                    <!-- Tent / Camp in front -->
+                    <path d="M120 250 L250 180 L380 250 Z" fill="#E53E3E" opacity="0.9"/>
+                    <path d="M170 250 L250 200 L330 250 Z" fill="#F7FAFC"/>
+                    <circle cx="250" cy="140" r="22" fill="#E53E3E" opacity="0.2"/>
+                    <path d="M250 125 L250 155 M235 140 L265 140" stroke="#E53E3E" stroke-width="4" stroke-linecap="round"/>
+                </svg>
+            </div>
+            <div class="why-donate-content">
+                <div class="hero-tagline">
+                    <i class="fa-solid fa-hospital-user"></i> Partner With Us
+                </div>
+                <h3>Host a Blood Drive at Your Location</h3>
+                <p>Organizing a blood donation camp at your corporate office, university, residential community, or social center is a fantastic way to give back to the community and foster civic solidarity.</p>
+                <p style="margin-top: 10px;">PulseLife supplies everything needed for a successful drive:</p>
+                <ul style="margin: 15px 0; padding-left: 20px; list-style-type: disc; font-size: 0.95rem; color: var(--muted-text);">
+                    <li>Professional medical practitioners and support technicians.</li>
+                    <li>Sufficient blood collection bags, donor screening sets, and sanitizers.</li>
+                    <li>Free snacks, beverages, and recovery items for donors.</li>
+                    <li>Marketing resources, banner designs, and digital sign-up calendars.</li>
+                </ul>
+                <a href="contact.html?subject=Host+a+Blood+Camp" class="btn btn-primary">
+                    <i class="fa-solid fa-envelope-open-text"></i> Submit Hosting Request
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-widget about-widget">
+                <a href="index.html" class="logo">
+                    <i class="fa-solid fa-droplet text-primary"></i>
+                    <span style="color:#FFF;">Pulse</span>Life
+                </a>
+                <p style="margin-top: 15px;">PulseLife is a modern platform committed to bridging the gap between blood donors and recipients. We facilitate accessible, safe, and efficient blood donations to save lives.</p>
+                <div class="footer-socials">
+                    <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-widget">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="camps.html">Blood Camps</a></li>
+                    <li><a href="register.html">Donor Registration</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-widget">
+                <h3>Support & Info</h3>
+                <ul class="footer-links">
+                    <li><a href="about.html#eligibility">Eligibility Criteria</a></li>
+                    <li><a href="about.html#faq">FAQ Section</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="contact.html">Emergency Request</a></li>
+                </ul>
+            </div>
+            <div class="footer-widget">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our newsletter to receive updates on upcoming blood donation camps, health tips, and impact stories.</p>
+                <form class="newsletter-form" action="#" onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+                    <input type="email" placeholder="Your Email Address" class="newsletter-input" required aria-label="Email address for newsletter">
+                    <button type="submit" class="newsletter-btn" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 PulseLife. All Rights Reserved. Designed for saving lives.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Location Map Modal -->
+    <div id="mapModal" class="modal">
+        <div class="modal-content" style="max-width: 600px;">
+            <button class="close-modal" aria-label="Close modal">&times;</button>
+            <h3 id="mapModalTitle" style="font-weight: 700; margin-bottom: 20px; color: var(--dark-bg);">Camp Location Map</h3>
+            <div style="border-radius: var(--border-radius); overflow: hidden; height: 350px; background-color: var(--light-bg); border: 1px solid var(--border-color); display: flex; align-items: center; justify-content: center; position: relative;">
+                
+                <!-- Styled mock map vector layout inside frame -->
+                <svg width="100%" height="100%" viewBox="0 0 500 350" fill="none" xmlns="http://www.w3.org/2000/svg" style="background-color:#EBF8FF;">
+                    <!-- Grid Lines representing streets -->
+                    <rect x="0" y="0" width="500" height="350" fill="#E2E8F0" opacity="0.3"/>
+                    
+                    <!-- Main Streets -->
+                    <rect x="0" y="80" width="500" height="40" fill="#EDF2F7"/>
+                    <rect x="180" y="0" width="50" height="350" fill="#EDF2F7"/>
+                    <rect x="0" y="240" width="500" height="40" fill="#EDF2F7"/>
+                    <rect x="360" y="0" width="40" height="350" fill="#EDF2F7"/>
+                    
+                    <!-- Park area -->
+                    <rect x="30" y="140" width="130" height="80" rx="5" fill="#C6F6D5"/>
+                    <text x="65" y="185" fill="#22543D" font-size="12" font-weight="600">Green Park</text>
+                    
+                    <!-- Campus area -->
+                    <rect x="250" y="130" width="90" height="90" rx="5" fill="#FEFCBF"/>
+                    <text x="268" y="180" fill="#744210" font-size="11" font-weight="600">Tech Block</text>
+
+                    <!-- Route path -->
+                    <path d="M205 350 V260 H380 V100 H250" stroke="#FF6B6B" stroke-width="6" stroke-dasharray="8 4" stroke-linecap="round"/>
+                    
+                    <!-- Start Point -->
+                    <circle cx="205" cy="330" r="10" fill="#3182CE"/>
+                    <circle cx="205" cy="330" r="4" fill="white"/>
+                    <text x="110" y="334" fill="#2B6CB0" font-size="10" font-weight="600">Donation Route</text>
+
+                    <!-- Camp Destination Pin -->
+                    <g transform="translate(250, 100)">
+                        <path d="M0 -24 C-8 -24 -15 -17 -15 -9 C-15 4 0 20 0 20 C 0 20 15 4 15 -9 C15 -17 8 -24 0 -24 Z" fill="#E53E3E" filter="drop-shadow(0 4px 6px rgba(0,0,0,0.2))"/>
+                        <circle cx="0" cy="-9" r="6" fill="white"/>
+                    </g>
+                    <text x="210" y="65" fill="#9B2C2C" font-size="12" font-weight="700">CAMP LOCATION</text>
+                </svg>
+            </div>
+            <p style="margin-top: 15px; color: var(--muted-text); font-size: 0.9rem;">
+                <i class="fa-solid fa-circle-info" style="color: var(--primary);"></i> Free shuttle services are available from the nearest Metro Station to the camp entrance. Show your registration card to access.
+            </p>
+        </div>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="js/script.js"></script>
+    <script>
+        // Inline Modal map helper since it's dynamic to the card parameters
+        function openMapModal(campName) {
+            const modal = document.getElementById('mapModal');
+            const title = document.getElementById('mapModalTitle');
+            if (modal && title) {
+                title.innerText = campName + " - Route Map";
+                modal.classList.add('active');
+            }
+        }
+    </script>
+</body>
+</html>
